@@ -1,0 +1,33 @@
+.d1{
+    background-color: aqua;
+}
+
+.d2{
+    background-color: rgb(223, 123, 106);
+}
+
+.d3{
+    background-color: rgb(101, 236, 89);
+}
+
+.d4{
+    background-color: rgb(255, 118, 203);
+}
+
+.d5{
+    background-color: rgb(255, 238, 143);
+}
+
+.container{
+    display: grid;
+    background-color: gray;
+    font-size: 40px;
+    width: 100;
+    gap: 20px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 100px 2fr;
+  grid-template-rows: 50px 50px 50px;
+}
